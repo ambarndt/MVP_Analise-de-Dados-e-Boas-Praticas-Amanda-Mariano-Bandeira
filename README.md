@@ -35,7 +35,7 @@ Caso a URL não esteja acessível, o código lê `MVP_Analise de Dados_Movimenta
 
 ## Dados
 
-- **Fonte:** ANP, painéis dinâmicos de produção de petróleo e gás natural (https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/paineis-dinamicos-da-anp).
+- **Fonte:** ANP, painéis dinâmicos de produção de petróleo e gás natural (https://www.google.com/url?q=https%3A%2F%2Fwww.gov.br%2Fanp%2Fpt-br%2Fcentrais-de-conteudo%2Fpaineis-dinamicos-da-anp%2Fpaineis-dinamicos-sobre-exploracao-e-producao-de-petroleo-e-gas%2Fpaineis-dinamicos-de-producao-de-petroleo-e-gas-natural).
 - **Período analisado:** 2020-01 a 2025-12 (72 meses, anos completos). A exportação vai até 2026-11, mas novembro de 2026 é parcial, e 2026 fica fora do recorte de escopo (seção 2.1 do notebook), e os dados de 2026 permanecem em `df_origem`.
 - **Unidade de observação:** campo em um mês. Valores em mil m³/d (metros cúbicos por dia).
 - **Médias anuais por campo:** soma dos volumes mensais do ano dividida por 12 (meses sem registro ou com volume zero contam como zero).
